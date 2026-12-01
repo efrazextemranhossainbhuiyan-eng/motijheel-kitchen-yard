@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b2d">
+  <meta name="description" content="MOTIJHEEL KITCHEN YARD digital restaurant menu">
+  <title>MOTIJHEEL KITCHEN YARD | Menu</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="topline">
+      <img class="brand-logo" src="images/logo.png" alt="Motijheel Kitchen Yard restaurant logo">
+      <button id="languageBtn" class="language-btn" type="button" aria-label="Change language">বাংলা</button>
+    </div>
+    <p class="eyebrow" data-en="WELCOME TO" data-bn="স্বাগতম">WELCOME TO</p>
+    <h1>MOTIJHEEL<br>KITCHEN YARD</h1>
+    <p class="tagline" data-en="Your Taste Destination" data-bn="স্বাদের ঠিকানা">Your Taste Destination</p>
+    <a class="menu-jump" href="#menu" data-en="EXPLORE MENU ↓" data-bn="মেনু দেখুন ↓">EXPLORE MENU ↓</a>
+  </header>
+  <main id="menu" class="container">
+    <section class="intro"><div><p class="eyebrow green" data-en="MADE TO BE ENJOYED" data-bn="স্বাদে ভরপুর">MADE TO BE ENJOYED</p><h2 data-en="Our Menu" data-bn="আমাদের মেনু">Our Menu</h2></div><span class="bilingual-note" data-en="বাংলা • English" data-bn="বাংলা • English">বাংলা • English</span></section>
+    <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search dishes / খাবার খুঁজুন" data-en-placeholder="Search dishes" data-bn-placeholder="খাবার খুঁজুন"></label>
+    <nav id="categories" class="categories" aria-label="Menu categories"></nav>
+    <section id="menuItems" class="menu-grid" aria-live="polite"></section>
+    <p id="emptyState" class="empty hidden" data-en="No dishes found. Try another search." data-bn="কোনো খাবার পাওয়া যায়নি। অন্য কিছু খুঁজুন।">No dishes found. Try another search.</p>
+    <section class="contact-card"><p class="eyebrow" data-en="COME VISIT US" data-bn="আমাদের সাথে দেখা করুন">COME VISIT US</p><h2 data-en="MOTIJHEEL KITCHEN YARD" data-bn="মতিঝিল কিচেন ইয়ার্ড">MOTIJHEEL KITCHEN YARD</h2><p data-en="We look forward to serving you." data-bn="আপনাকে আপ্যায়ন করার অপেক্ষায় আছি।">We look forward to serving you.</p><p class="contact-line">17, Motijheel C/A, Dhaka-1000</p><p class="contact-line">Hotline: 01407065200 · 01407065201</p><p class="contact-line">mkyrcp2021@gmail.com · www.motijheelkitchenyar.com</p><p class="vat-note" data-en="5% VAT applicable" data-bn="৫% ভ্যাট প্রযোজ্য">5% VAT applicable</p></section>
+  </main>
+  <footer>© <span id="year"></span> MOTIJHEEL KITCHEN YARD</footer>
+  <script src="menu.js"></script><script src="app.js"></script>
+</body>
+</html>
